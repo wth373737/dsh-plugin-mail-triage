@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-mail-triage",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "description": "Mail triage and safe cleanup for DeepSeek Harness: incremental read-only scan, rule engine plus local-model classification, triage report, explicit approval, then move-to-Trash only.",
   "exports": {
@@ -48,7 +48,8 @@
   },
   "homepage": "https://github.com/wth373737/dsh-plugin-mail-triage#readme",
   "engines": {
-    "node": ">=22.5"
+    "node": ">=22.5",
+    "dsh": ">=0.4.0-rc.1 <0.5.0-0"
   }
 }
 

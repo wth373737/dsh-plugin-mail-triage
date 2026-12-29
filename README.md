@@ -1,5 +1,7 @@
 # dsh-plugin-mail-triage
 
+> **DSH compatibility:** v1.0.3 adapts to DSH **0.4.0-rc.1** (`engines.dsh: ">=0.4.0-rc.1 <0.5.0-0"`); metadata/docs only, runtime code unchanged. Verified in an isolated sandboxed 0.4.0-rc.1 probe (tool registration/activation only; no real mailbox or Ollama access).
+
 Mail triage and safe cleanup for **DeepSeek Harness**.
 
 Read-only incremental triage first, an explicit approval second, and only then a
